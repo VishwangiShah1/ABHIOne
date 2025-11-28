@@ -1,0 +1,964 @@
+{
+  "formTitle": "Leads",
+  "saveBtnTitle": "Save",
+  "prevBtnTitle": "",
+  "resetBtnTitle": "",
+  "calculateBtnTitle": "",
+  "saveBtnFunction": "getPremiumAmount",
+  "themeFile": "ABHI.css",
+  "formSections": [
+    {
+      "sectionTitle": "Lead Details",
+      "visibleLabel": true,
+      "visible": true,
+      "class": "col-md-12 section-title",
+      "formControls": [
+        {
+          "name": "salutation",
+          "label": "Salutation",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "subType": "",
+          "class": "col-12 col-md-6 col-lg-3",
+          "options": [
+            { "name": "Mr", "value": "Mr", "selected": false },
+            { "name": "Mrs", "value": "Mrs", "selected": false },
+            { "name": "Ms", "value": "Ms", "selected": false },
+            { "name": "Dr", "value": "Dr", "selected": false },
+            { "name": "Mx", "value": "Mx", "selected": false },
+            { "name": "Miss", "value": "Miss", "selected": false },
+            { "name": "Others", "value": "Others", "selected": false }
+          ],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Salutaion is required"
+            }
+          ]
+        },
+        {
+          "name": "firstName",
+          "label": "First Name",
+          "visibleLabel": true,
+          "type": "text",
+          "disabled": false,
+          "value": "",
+          "visible": true,
+          "class": "col-12 col-md-6 col-lg-3",
+          "maxlength": 15,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "First Name is required"
+            },
+            {
+              "validatorName": "pattern",
+              "pattern": "^[A-Za-z]+$",
+              "message": "First Name should contain only alphabets"
+            }
+          ]
+        },
+        {
+          "name": "middleName",
+          "label": "Middle Name",
+          "visibleLabel": true,
+          "type": "text",
+          "value": "",
+          "visible": true,
+          "class": "col-12 col-md-6 col-lg-3",
+          "maxlength": 15,
+          "validators": [
+            {
+              "validatorName": "pattern",
+              "pattern": "^[A-Za-z]+$",
+              "message": "Middle Name should contain only alphabets"
+            }
+          ]
+        },
+        {
+          "name": "lastName",
+          "label": "Last Name",
+          "visibleLabel": true,
+          "type": "text",
+          "disabled": false,
+          "value": "",
+          "visible": true,
+          "class": "col-12 col-md-6 col-lg-3",
+          "maxlength": 15,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Last Name is required"
+            },
+            {
+              "validatorName": "pattern",
+              "pattern": "^[A-Za-z]+$",
+              "message": "Last Name should contain only alphabets"
+            }
+          ]
+        },
+        {
+          "name": "phoneNumber",
+          "label": "Mobile Number",
+          "visibleLabel": true,
+          "visible": true,
+          "type": "phonenumber",
+          "disabled": false,
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Mobile No is required field"
+            },
+            {
+              "validatorName": "pattern",
+              "pattern": "^[6-9]\\d{9}$",
+              "message": "Mobile No is not valid"
+            }
+          ]
+        },
+        {
+          "name": "isWhatsapp",
+          "label": "Is WhatsApp Available for Mobile Number?",
+          "visibleLabel": true,
+          "type": "select",
+          "value": "",
+          "class": "",
+          "options": [
+            { "name": "Yes", "value": "Y", "selected": false },
+            { "name": "No", "value": "N", "selected": false }
+          ],
+          "dependentControls": [],
+          "visible": true,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": ""
+            },
+            {
+              "validatorName": "pattern",
+              "pattern": "",
+              "message": ""
+            }
+          ]
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "visible": true,
+          "visibleLabel": true,
+          "type": "email",
+          "disabled": false,
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Email Id is required field"
+            },
+            {
+              "validatorName": "pattern",
+              "pattern": "^(?!.*[._-]{2})[a-zA-Z0-9]+([._-][a-zA-Z0-9]+)*@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,4}$",
+              "message": "Email Id is not valid"
+            }
+          ]
+        },
+        {
+          "name": "gender",
+          "label": "Gender",
+          "visibleLabel": true,
+          "type": "select",
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "visible": true,
+          "options": [
+            { "name": "Male", "value": "M" },
+            { "name": "Female", "value": "F" },
+            { "name": "Other", "value": "O" }
+          ],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Gender is required field."
+            }
+          ]
+        },
+        {
+          "name": "dob",
+          "label": "DOB",
+          "visibleLabel": false,
+          "type": "date",
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "dependentControls": ["memberAgeProposer"],
+          "visible": true,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "DOB is required field."
+            },
+            {
+              "validatorName": "pattern",
+              "pattern": "^(\\d{4})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$",
+              "message": "DOB should be in yyyy-mm-dd format."
+            }
+          ]
+        },
+        {
+          "name": "age",
+          "label": "Age",
+          "visibleLabel": true,
+          "type": "text",
+          "disabled": true,
+          "value": "",
+          "visible": true,
+          "class": "col-12 col-md-6 col-lg-4",
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Age is required field."
+            },
+            {
+              "validatorName": "pattern",
+              "pattern": "^(1[8-9]|[2-9][0-9]|1[0-1][0-9]|120)$",
+              "message": "Age should be between 18-120years"
+            }
+          ]
+        },
+        {
+          "name": "maritalStatus",
+          "label": "Marital Status",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "options": [
+            { "name": "Married", "value": "Married" },
+            { "name": "Single", "value": "Single" },
+            { "name": "Widow(er)", "value": "Widow(er)" },
+            { "name": "Separated", "value": "Separated" },
+            { "name": "Divorced", "value": "Divorced" },
+            { "name": "Live In", "value": "Live In" }
+          ],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Marital Status is required field"
+            }
+          ]
+        },
+        {
+          "name": "numberOfKids",
+          "label": "No. of Kids",
+          "visibleLabel": true,
+          "type": "text",
+          "value": "",
+          "visible": false,
+          "class": "col-12 col-md-6 col-lg-3",
+          "maxlength": 2,
+          "validators": [
+            {
+              "validatorName": "pattern",
+              "pattern": "^[0-9]+$",
+              "message": "Number of Kids should contain only numbers"
+            }
+          ]
+        },
+        {
+          "name": "occupation",
+          "label": "Occupation",
+          "visibleLabel": true,
+          "getAllOption": "getAllOccupation",
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "options": [
+            {
+              "id": "O464",
+              "value": "Retired",
+              "name": "Retired"
+            },
+            {
+              "id": "O490",
+              "value": "STUDENT",
+              "name": "STUDENT"
+            },
+            {
+              "id": "O553",
+              "value": "Salaried",
+              "name": "Salaried"
+            },
+            {
+              "id": "O554",
+              "value": "Not Employed",
+              "name": "Not Employed"
+            },
+            {
+              "id": "O555",
+              "value": "House Wife/Husband",
+              "name": "House Wife/Husband"
+            },
+            {
+              "id": "O556",
+              "value": "Self Employed",
+              "name": "Self Employed"
+            },
+            {
+              "id": "O014",
+              "value": "Accountants",
+              "name": "Accountants"
+            },
+            {
+              "id": "O140",
+              "value": "Ambulance Attendant",
+              "name": "Ambulance Attendant"
+            },
+            {
+              "id": "O015",
+              "value": "Architects",
+              "name": "Architects"
+            },
+            {
+              "id": "O018",
+              "value": "Bankers",
+              "name": "Bankers"
+            },
+            {
+              "id": "O041",
+              "value": "Big game hunting",
+              "name": "Big game hunting"
+            },
+            {
+              "id": "O019",
+              "value": "Builders",
+              "name": "Builders"
+            },
+            {
+              "id": "O051",
+              "value": "business",
+              "name": "business"
+            },
+            {
+              "id": "O103",
+              "value": "business1",
+              "name": "business1"
+            },
+            {
+              "id": "O104",
+              "value": "business2",
+              "name": "business2"
+            },
+            {
+              "id": "O105",
+              "value": "business3",
+              "name": "business3"
+            },
+            {
+              "id": "O106",
+              "value": "business4",
+              "name": "business4"
+            },
+            {
+              "id": "O024",
+              "value": "Businessmen",
+              "name": "Businessmen"
+            },
+            {
+              "id": "O025",
+              "value": "Clerical & Administrative functions",
+              "name": "Clerical & Administrative functions"
+            },
+            {
+              "id": "O016",
+              "value": "Consulting engineers",
+              "name": "Consulting engineers"
+            },
+            {
+              "id": "O020",
+              "value": "Contractors",
+              "name": "Contractors"
+            },
+            {
+              "id": "O012",
+              "value": "Doctors",
+              "name": "Doctors"
+            },
+            {
+              "id": "O032",
+              "value": "Drivers",
+              "name": "Drivers"
+            },
+            {
+              "id": "O052",
+              "value": "Employee",
+              "name": "Employee"
+            },
+            {
+              "id": "O022",
+              "value": "Engineers",
+              "name": "Engineers"
+            },
+            {
+              "id": "O021",
+              "value": "Engineers on site engaged in superintending functi",
+              "name": "Engineers on site engaged in superintending functi"
+            },
+            {
+              "id": "O066",
+              "value": "Engineers on site engaged in superintending functions only",
+              "name": "Engineers on site engaged in superintending functions only"
+            },
+            {
+              "id": "O110",
+              "value": "Factory Worker",
+              "name": "Factory Worker"
+            },
+            {
+              "id": "O107",
+              "value": "Government Employee",
+              "name": "Government Employee"
+            },
+            {
+              "id": "O004",
+              "value": "Housewife",
+              "name": "Housewife"
+            },
+            {
+              "id": "O095",
+              "value": "IT Professionals",
+              "name": "IT Professionals"
+            },
+            {
+              "id": "O013",
+              "value": "Lawyers",
+              "name": "Lawyers"
+            },
+            {
+              "id": "O033",
+              "value": "Manual laborers (except those falling under Group",
+              "name": "Manual laborers (except those falling under Group"
+            },
+            {
+              "id": "O077",
+              "value": "Manual laborers (except those falling under Group III)",
+              "name": "Manual laborers (except those falling under Group III)"
+            },
+            {
+              "id": "O112",
+              "value": "Mass Affluent",
+              "name": "Mass Affluent"
+            },
+            {
+              "id": "O031",
+              "value": "Mechanics",
+              "name": "Mechanics"
+            },
+            {
+              "id": "O113",
+              "value": "Micro & SME Owner/Trader",
+              "name": "Micro & SME Owner/Trader"
+            },
+            {
+              "id": "O009",
+              "value": "Others",
+              "name": "Others"
+            },
+            {
+              "id": "O034",
+              "value": "Persons working in underground mines,explosives, m",
+              "name": "Persons working in underground mines,explosives, m"
+            },
+            {
+              "id": "O078",
+              "value": "Persons working in underground mines,explosives, magazines",
+              "name": "Persons working in underground mines,explosives, magazines"
+            },
+            {
+              "id": "O002",
+              "value": "Private Service",
+              "name": "Private Service"
+            },
+            {
+              "id": "O027",
+              "value": "Professional Athletics",
+              "name": "Professional Athletics"
+            },
+            {
+              "id": "O101",
+              "value": "Sailors",
+              "name": "Sailors"
+            },
+            {
+              "id": "O109",
+              "value": "Urban Aspirer",
+              "name": "Urban Aspirer"
+            },
+            {
+              "id": "O111",
+              "value": "Small & Marginal Farmers",
+              "name": "Small & Marginal Farmers"
+            },
+            {
+              "id": "O028",
+              "value": "Sportsmen",
+              "name": "Sportsmen"
+            },
+            {
+              "id": "O017",
+              "value": "Teachers",
+              "name": "Teachers"
+            },
+            {
+              "id": "O023",
+              "value": "Veterinary Doctors",
+              "name": "Veterinary Doctors"
+            },
+            {
+              "id": "O029",
+              "value": "Wood working Machinists",
+              "name": "Wood working Machinists"
+            },
+            {
+              "id": "O030",
+              "value": "Workers",
+              "name": "Workers"
+            },
+            {
+              "id": "O035",
+              "value": "workers involved in electrical installation with h",
+              "name": "workers involved in electrical installation with h"
+            },
+            {
+              "id": "O079",
+              "value": "Workers involved in electrical installation with high tension supply",
+              "name": "Workers involved in electrical installation with high tension supply"
+            },
+            {
+              "id": "O042",
+              "value": "Persons engaged in activities like racing on wheel",
+              "name": "Persons engaged in activities like racing on wheel"
+            },
+            {
+              "id": "O040",
+              "value": "Persons engaged in Adventurous  Sports",
+              "name": "Persons engaged in Adventurous  Sports"
+            },
+            {
+              "id": "O039",
+              "value": "Persons working as Air Crew and Ship Crew",
+              "name": "Persons working as Air Crew and Ship Crew"
+            },
+            {
+              "id": "O190",
+              "value": "Bus Guards/cleaner",
+              "name": "Bus Guards/cleaner"
+            },
+            {
+              "id": "1070",
+              "value": "Detective - Private",
+              "name": "Detective - Private"
+            },
+            {
+              "id": "1038",
+              "value": "Paramedical Personnel",
+              "name": "Paramedical Personnel"
+            }
+          ],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Occupation is required field"
+            }
+          ]
+        },
+        {
+          "name": "education",
+          "label": "Education",
+          "visibleLabel": true,
+          "visible": true,
+          "type": "select",
+          "value": "",
+          "getAllOption": "getEducationType",
+          "class": "col-12 col-md-6 col-lg-4",
+          "options": [
+            { "name": "Below Metric", "value": "Below Metric" },
+            { "name": "Metric", "value": "Metric" },
+            { "name": "Under Graduate", "value": "Under Graduate" },
+            { "name": "Graduate", "value": "Graduate" },
+            { "name": "Post Graduate", "value": "Post Graduate" },
+            { "name": "Diploma", "value": "Diploma" },
+            { "name": "Professional", "value": "Professional" },
+            { "name": "Other", "value": "Other" }
+          ],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Education is required field"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Address",
+      "visibleLabel": true,
+      "visible": true,
+      "class": "col-md-12 section-title",
+      "formControls": [
+        {
+          "name": "address1",
+          "label": "Address 1",
+          "class": "col-12 col-md-6 col-lg-3",
+          "disabled": false,
+          "visible": true,
+          "visibleLabel": true,
+          "value": "",
+          "type": "text",
+          "maxlength": 50
+        },
+        {
+          "name": "address2",
+          "label": "Address 2",
+          "class": "col-12 col-md-6 col-lg-3",
+          "disabled": false,
+          "visible": true,
+          "visibleLabel": true,
+          "value": "",
+          "type": "text",
+          "maxlength": 50
+        },
+        {
+          "name": "address3",
+          "label": "Address 3",
+          "class": "col-12 col-md-6 col-lg-3",
+          "disabled": false,
+          "visible": true,
+          "visibleLabel": true,
+          "value": "",
+          "type": "text",
+          "maxlength": 50
+        },
+        {
+          "name": "pincode",
+          "label": "Pincode",
+          "visibleLabel": true,
+          "visible": true,
+          "type": "text",
+          "disabled": false,
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Pincode is required field"
+            },
+            {
+              "validatorName": "pattern",
+              "pattern": "^[1-9][0-9]{5}$",
+              "message": "Pincode is not valid"
+            }
+          ]
+        },
+        {
+          "name": "city",
+          "label": "City",
+          "class": "col-12 col-md-6 col-lg-3",
+          "disabled": true,
+          "visible": true,
+          "visibleLabel": true,
+          "value": "",
+          "type": "text"
+        },
+        {
+          "name": "state",
+          "label": "State",
+          "class": "col-md-2",
+          "visibleLabel": true,
+          "disabled": true,
+          "visible": true,
+          "value": "",
+          "type": "text"
+        },
+        {
+          "name": "zone",
+          "label": "Zone",
+          "class": "col-12 col-md-6 col-lg-3",
+          "visible": true,
+          "visibleLabel": true,
+          "disabled": true,
+          "value": "",
+          "type": "text"
+        },
+        {
+          "name": "zoneCode",
+          "label": "zoneCode",
+          "class": "col-12 col-md-6 col-lg-4",
+          "visibleLabel": false,
+          "visible": false,
+          "value": "",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Product Details",
+      "visibleLabel": true,
+      "visible": true,
+      "class": "col-md-12 section-title",
+      "formControls": [
+        {
+          "name": "interestedProductName",
+          "label": "Interested Product Name",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "subType": "",
+          "class": "col-12 col-md-6 col-lg-3",
+          "options": [{ "name": "Hello", "value": "Hello" }],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Product name is required"
+            }
+          ]
+        },
+        {
+          "name": "sumInsured",
+          "label": "Interested Sum Insured",
+          "visibleLabel": true,
+          "visible": true,
+          "type": "select",
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "options": [],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Sum Insured is required field"
+            }
+          ]
+        },
+        {
+          "name": "policyType",
+          "label": "Policy Type",
+          "visibleLabel": true,
+          "visible": true,
+          "type": "select",
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "options": [
+            {
+              "name": "FAMILY FLOATER",
+              "value": "Family Floater",
+              "selected": true
+            },
+            {
+              "name": "MULTI INDIVIDUAL",
+              "value": "Multi Individual",
+              "selected": false
+            }
+          ],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Policy Type is required field."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Update Lead Status",
+      "visibleLabel": true,
+      "visible": false,
+      "class": "col-md-12 section-title",
+      "formControls": [
+        {
+          "name": "leadStatus",
+          "label": "Lead Status",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-3",
+          "options": [
+            { "name": "Open", "value": "Open" },
+            { "name": "In progress", "value": "In progress" },
+            { "name": "Won", "value": "Won" },
+            { "name": "Lost", "value": "Lost" },
+            { "name": "Lead Aged", "value": "Lead Aged" }
+          ]
+        },
+        {
+          "name": "leadPriority",
+          "label": "Lead Priority",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-3",
+          "options": [
+            { "name": "Hot", "value": "Hot" },
+            { "name": "Warm", "value": "Warm" },
+            { "name": "Cold", "value": "Cold" }
+          ]
+        },
+        {
+          "name": "leadAssignee",
+          "label": "Assigned To",
+          "visibleLabel": true,
+          "type": "text",
+          "visible": true,
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-3"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Notes",
+      "visibleLabel": true,
+      "visible": false,
+      "class": "col-md-12 section-title",
+      "formControls": [
+        {
+          "name": "activityName",
+          "label": "Activity Title",
+          "visibleLabel": true,
+          "type": "text",
+          "disabled": false,
+          "value": "",
+          "visible": true,
+          "class": "col-12 col-md-6 col-lg-3",
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Activity Type is required"
+            }
+          ]
+        },
+        {
+          "name": "activitystartdate",
+          "label": "Activity Start Date",
+          "visibleLabel": true,
+          "type": "date",
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "visible": true,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Activity Start Date is required field."
+            }
+          ]
+        },
+        {
+          "name": "activitystarttime",
+          "label": "Activity Start Time",
+          "visibleLabel": true,
+          "type": "time",
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "visible": true,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Activity Start Time is required field."
+            }
+          ]
+        },
+        {
+          "name": "activityenddate",
+          "label": "Activity End Date",
+          "visibleLabel": true,
+          "type": "date",
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "visible": true,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Activity End Date is required field."
+            }
+          ]
+        },
+        {
+          "name": "activityendtime",
+          "label": "Activity End Time",
+          "visibleLabel": true,
+          "type": "time",
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "visible": true,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Activity End Time is required field."
+            }
+          ]
+        },
+        {
+          "name": "activitytype",
+          "label": "Select Activity Type",
+          "visibleLabel": true,
+          "getAllOption": "fetchactivitytype",
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "class": "col-12 col-md-6 col-lg-4",
+          "options": [],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Activity Type is required field"
+            }
+          ]
+        },
+        {
+          "name": "note",
+          "label": "Note",
+          "visibleLabel": true,
+          "type": "text",
+          "disabled": false,
+          "value": "",
+          "visible": true,
+          "class": "col-12 col-md-6 col-lg-3",
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Note is required"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

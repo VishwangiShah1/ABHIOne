@@ -1,0 +1,89 @@
+[
+  {
+    "id": "1",
+    "icon": "ActiveOne",
+    "heading": "ABHI Activ One Max",
+    "recommended": true,
+    "features": [
+      {
+        "name": "Policy Premium Return",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      },
+      {
+        "name": "Non-Medical Expense",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      },
+      {
+        "name": "Unlimited Cover Refill",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      },
+      {
+        "name": "Uncapped Hospitalization Expense",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      }
+    ],
+    "premiumOptions": [
+      { "amount": "₹6863", "duration": "/1yr" },
+      { "amount": "₹12863", "duration": "/2yr" },
+      { "amount": "₹22863", "duration": "/3yr" }
+    ]
+  },
+  {
+    "id": "2",
+    "icon": "ActiveHealth",
+    "heading": "ABHI Active Health Platinum Enhanced",
+    "recommended": false,
+    "features": [
+      {
+        "name": "Day 1 cover for chronic care",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      },
+      {
+        "name": "50% extra claim-free year",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      },
+      {
+        "name": "Cashless home treatment",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      },
+      {
+        "name": "Policy premium return",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      }
+    ],
+    "premiumOptions": [
+      { "amount": "₹7863", "duration": "/1yr" },
+      { "amount": "₹13863", "duration": "/2yr" },
+      { "amount": "₹24863", "duration": "/3yr" }
+    ]
+  },
+  {
+    "id": "3",
+    "icon": "ActiveHealth",
+    "heading": "ABHI Active Health Platinum Enhanced",
+    "recommended": true,
+    "features": [
+      {
+        "name": "Day 1 cover for chronic care",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      },
+      {
+        "name": "50% extra claim-free year",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      },
+      {
+        "name": "Cashless home treatment",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      },
+      {
+        "name": "Policy premium return",
+        "checkIcon": "assets/PlanDetail/checkIcon.svg"
+      }
+    ],
+    "premiumOptions": [
+      { "amount": "₹5863", "duration": "/1yr" },
+      { "amount": "₹11863", "duration": "/2yr" },
+      { "amount": "₹21863", "duration": "/3yr" }
+    ]
+  }
+]

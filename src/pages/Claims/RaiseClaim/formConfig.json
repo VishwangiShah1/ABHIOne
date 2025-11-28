@@ -1,0 +1,367 @@
+{
+  "formTitle": "Raise Claims",
+  "formSections": [
+    {
+      "sectionTitle": "Claim Details",
+      "visibleLabel": true,
+      "visible": true,
+      "formControls": [
+        {
+          "name": "policyNumber",
+          "label": "Search Policy Number",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "disabled": false,
+          "options": [{ "name": "Hello", "value": "Hello" }],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Policy Number is required"
+            }
+          ]
+        },
+        {
+          "name": "memberName",
+          "label": "Select Members",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "disabled": true,
+          "options": [],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Member is required"
+            }
+          ]
+        },
+        {
+          "name": "claimType",
+          "label": "Claim Type",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": true,
+          "value": "",
+          "disabled": true,
+          "options": [
+            { "name": "Cashless", "value": "Cashless" },
+            { "name": "Reimbursement", "value": "Reimbursement" }
+          ],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Claim Type is required"
+            }
+          ]
+        },
+        {
+          "name": "coverName",
+          "label": "Cover Name",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": false,
+          "value": "",
+          "disabled": true,
+          "options": [],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Cover Name is required"
+            }
+          ]
+        },
+        {
+          "name": "claimedAmount",
+          "label": "Claim Amount",
+          "visibleLabel": true,
+          "type": "number",
+          "visible": true,
+          "value": "",
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Claim Amount is required"
+            }
+          ]
+        },
+        {
+          "name": "billsArray",
+          "label": "Add More Bills",
+          "visibleLabel": true,
+          "type": "billsArray",
+          "visible": false,
+          "value": [{ "billNo": "", "billDate": "", "billAmount": "" }],
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Add More Bills is required"
+            }
+          ]
+        },
+        {
+          "name": "admissionDate",
+          "label": "Date of Admission",
+          "visibleLabel": true,
+          "type": "date",
+          "visible": false,
+          "value": "",
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Date of Admission is required field."
+            }
+          ]
+        },
+        {
+          "name": "admissionTime",
+          "label": "Time of Admission",
+          "visibleLabel": true,
+          "type": "time",
+          "visible": false,
+          "value": "",
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Time of Admission is required field."
+            }
+          ]
+        },
+        {
+          "name": "dischargeDate",
+          "label": "Date of Discharge",
+          "visibleLabel": true,
+          "type": "date",
+          "visible": false,
+          "value": "",
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Date of Discharge is required field."
+            }
+          ]
+        },
+        {
+          "name": "dischargeTime",
+          "label": "Time of Discharge",
+          "visibleLabel": true,
+          "type": "time",
+          "visible": false,
+          "value": "",
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Time of Discharge is required field."
+            }
+          ]
+        },
+        {
+          "name": "state",
+          "label": "Select State",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": false,
+          "value": "",
+          "disabled": false,
+          "options": [{ "name": "Hello", "value": "Hello" }],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "State is required"
+            }
+          ]
+        },
+        {
+          "name": "city",
+          "label": "Select City",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": false,
+          "value": "",
+          "disabled": true,
+          "options": [{ "name": "Hello", "value": "Hello" }],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "City is required"
+            }
+          ]
+        },
+        {
+          "name": "hospitalName",
+          "label": "Select Hospital",
+          "visibleLabel": true,
+          "type": "select",
+          "visible": false,
+          "value": "",
+          "disabled": true,
+          "options": [{ "name": "Hello", "value": "Hello" }],
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Hospital is required"
+            }
+          ]
+        },
+        {
+          "name": "otherHospitalName",
+          "label": "Hospital Name",
+          "visibleLabel": true,
+          "type": "text",
+          "visible": false,
+          "value": "",
+          "disabled": true,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Hospital Name is required"
+            }
+          ]
+        },
+        {
+          "name": "hospitalAddress",
+          "label": "Hospital Address",
+          "visibleLabel": true,
+          "type": "text",
+          "visible": false,
+          "value": "",
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Claim Amount  is required"
+            }
+          ]
+        },
+        {
+          "name": "ailmentDescription",
+          "label": "Discription of Ailment",
+          "visibleLabel": true,
+          "type": "multilinetext",
+          "visible": true,
+          "value": "",
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": true,
+              "message": "Discription of Ailment is required"
+            }
+          ]
+        },
+        {
+          "name": "notes",
+          "label": "Add Notes",
+          "visibleLabel": true,
+          "type": "multilinetext",
+          "visible": true,
+          "value": "",
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Add Notes is required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Upload Documents",
+      "visibleLabel": true,
+      "visible": true,
+      "class": "col-md-12 section-title",
+      "formControls": [
+        {
+          "name": "documentsArray",
+          "label": "Upload Documents by lable",
+          "visibleLabel": true,
+          "type": "upload",
+          "visible": true,
+          "value": [
+            {
+              "documentId": "",
+              "documentName": "",
+              "labelName": "Any govt/KYC ID",
+              "status": ""
+            },
+            {
+              "documentId": "",
+              "documentName": "",
+              "labelName": "Hospital bill invoice",
+              "status": ""
+            },
+            {
+              "documentId": "",
+              "documentName": "",
+              "labelName": "Investigation report",
+              "status": ""
+            },
+            {
+              "documentId": "",
+              "documentName": "",
+              "labelName": "Doctor’s Prescription",
+              "status": ""
+            },
+            {
+              "documentId": "",
+              "documentName": "",
+              "labelName": "NEFT/ Cancelled cheque/ Passbook",
+              "status": ""
+            },
+            {
+              "documentId": "",
+              "documentName": "",
+              "labelName": "Hospital discharge form",
+              "status": ""
+            },
+            {
+              "documentId": "",
+              "documentName": "",
+              "labelName": "Consultation form",
+              "status": ""
+            },
+            {
+              "documentId": "",
+              "documentName": "",
+              "labelName": "Claim form",
+              "status": ""
+            }
+          ],
+          "disabled": false,
+          "validators": [
+            {
+              "validatorName": "required",
+              "required": false,
+              "message": "Member is required"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

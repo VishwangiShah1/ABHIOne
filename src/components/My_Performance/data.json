@@ -1,0 +1,46 @@
+{
+  "agent": [
+    {
+      "id": 1,
+      "name": "Kavita desh",
+      "number": "0230002570824",
+      "icon": "agent_avatar.png",
+      "agentCode": "CAS 698",
+      "agentId": "CSUBC900",
+      "enduredNo": "Kavita Desh",
+      "businessType": "Roll Over",
+      "productName": "Activ Health",
+      "policyNumber": "477-565-679-595",
+      "policyStartType": "2023-03-15",
+      "policyEndType": "2023-03-15"
+    },
+    {
+      "id": 2,
+      "name": "Kavita desh",
+      "number": "0230002570824",
+      "icon": "agent_avatar.png",
+      "agentCode": "CAS 698",
+      "agentId": "CSUBC900",
+      "enduredNo": "Kavita Desh",
+      "businessType": "Roll Over",
+      "productName": "Activ Health",
+      "policyNumber": "477-565-679-595",
+      "policyStartType": "2023-03-15",
+      "policyEndType": "2023-03-15"
+    },
+    {
+      "id": 3,
+      "name": "Kavita desh",
+      "number": "0230002570824",
+      "icon": "agent_avatar.png",
+      "agentCode": "CAS 698",
+      "agentId": "CSUBC900",
+      "enduredNo": "Kavita Desh",
+      "businessType": "Roll Over",
+      "productName": "Activ Health",
+      "policyNumber": "477-565-679-595",
+      "policyStartType": "2023-03-15",
+      "policyEndType": "2023-03-15"
+    }
+  ]
+}

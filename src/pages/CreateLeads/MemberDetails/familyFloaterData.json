@@ -1,0 +1,38 @@
+{
+  "isSuccess": true,
+  "statusCode": 200,
+  "message": "Proposer Relationships Fetched Successfully",
+  "data": {
+    "relationShip": [
+      {
+        "id": "R001",
+        "value": "Self",
+        "name": "Self",
+        "isIncrement": false,
+        "imagePath": "assets/Self.png"
+      },
+      {
+        "id": "R002",
+        "value": "Spouse",
+        "name": "Spouse",
+        "isIncrement": false,
+        "imagePath": "assets/Spouse.png"
+      },
+      {
+        "id": "R003",
+        "value": "Son1",
+        "name": "Son1",
+        "isIncrement": true,
+        "imagePath": "assets/Son.png"
+      },
+      {
+        "id": "R004",
+        "value": "Daughter1",
+        "name": "Daughter1",
+        "isIncrement": true,
+        "imagePath": "assets/Daughter.png"
+      }
+    ]
+  },
+  "token": null
+}

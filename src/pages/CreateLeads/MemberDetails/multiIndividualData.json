@@ -1,0 +1,66 @@
+{
+  "isSuccess": true,
+  "statusCode": 200,
+  "message": "Proposer Relationships Fetched Successfully",
+  "data": {
+    "relationShip": [
+      {
+        "id": "R001",
+        "imagePath": "assets/Self.png",
+        "isIncrement": false,
+        "name": "Self",
+        "value": "Self"
+      },
+      {
+        "id": "R002",
+        "imagePath": "assets/Spouse.png",
+        "isIncrement": false,
+        "name": "Spouse",
+        "value": "Spouse"
+      },
+      {
+        "id": "R003",
+        "imagePath": "assets/Son.png",
+        "isIncrement": true,
+        "name": "Son1",
+        "value": "Son1"
+      },
+      {
+        "id": "R004",
+        "imagePath": "assets/Daughter.png",
+        "isIncrement": true,
+        "name": "Daughter1",
+        "value": "Daughter1"
+      },
+      {
+        "id": "R005",
+        "imagePath": "assets/Father.png",
+        "isIncrement": false,
+        "name": "Mother",
+        "value": "Mother"
+      },
+      {
+        "id": "R006",
+        "imagePath": "assets/Mother.png",
+        "isIncrement": false,
+        "name": "Father",
+        "value": "Father"
+      },
+      {
+        "id": "R007",
+        "imagePath": "assets/Mother.png",
+        "isIncrement": false,
+        "name": "Mother-In-Law",
+        "value": "Mother-In-Law"
+      },
+      {
+        "id": "R008",
+        "imagePath": "assets/Father.png",
+        "isIncrement": false,
+        "name": "Father-In-Law",
+        "value": "Father-In-Law"
+      }
+    ]
+  },
+  "token": null
+}

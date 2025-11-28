@@ -1,0 +1,162 @@
+import { StyleSheet } from "react-native";
+import { moderateScale } from "../../../res/scaling-utils";
+import { verticalScale } from "react-native-size-matters";
+import { spacingScale, spacingVerticalScale } from "../../../res/ScaledSheet";
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    padding: 2,
+    paddingTop: 10,
+  },
+  safeAreaView: {
+    flex: 1,
+    paddingTop: spacingVerticalScale.space_14,
+    marginHorizontal: spacingScale.m3,
+  },
+  fileCardContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#F7F7F7",
+    padding: 12,
+    borderRadius: 24,
+    marginBottom: 8,
+    shadowColor: "#F7F7F7",
+    shadowOpacity: 0.1,
+    shadowOffset: { width: 0, height: 1 },
+    shadowRadius: 1,
+    elevation: 1,
+  },
+  iconWrapper: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    justifyContent: "center",
+    alignItems: "center",
+    backgroundColor: "#FFFFFF",
+    borderWidth: 1,
+    borderColor: "#FFFFFF",
+    marginRight: 10,
+  },
+  fileCardContent: { flex: 1, marginLeft: 12 },
+  fileName: { fontWeight: "600", fontSize: 14, color: "#000000" },
+  fileType: { fontSize: 12, color: "#999" },
+  fileSize: { fontSize: 12, color: "#555", marginRight: 8 },
+  textType: {
+    fontSize: 10,
+    fontWeight: "600",
+    color: "#797979",
+  },
+  header: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "flex-end",
+    marginBottom: 16,
+  },
+  headerText: {
+    fontSize: 22,
+    fontWeight: "400",
+    color: "#C7222A",
+    marginLeft: 8,
+    marginBottom: 2,
+  },
+  input: {
+    height: 44,
+    borderWidth: 1,
+    borderColor: "#F1F3F6",
+    borderRadius: 12,
+    paddingHorizontal: 16,
+    backgroundColor: "#F1F3F6",
+    fontSize: 16,
+    color: "#2E2E2E",
+    shadowColor: "#2E2E2E",
+    shadowOpacity: 0.5,
+    shadowRadius: 10,
+    shadowOffset: {
+      height: 0,
+      width: 0,
+    },
+    elevation: 0.6,
+    marginBottom: 16,
+  },
+  attachmentLabel: {
+    fontSize: 12,
+    color: "#000000",
+    fontWeight: "500",
+    marginBottom: 12,
+  },
+  uploadContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+    borderWidth: 1.5,
+    borderStyle: "dashed",
+    borderColor: "#D5D7DE",
+    borderRadius: 14,
+    padding: 16,
+    backgroundColor: "#F1F3F6",
+  },
+  uploadButtonWrapper: {
+    alignItems: "center",
+    justifyContent: "center",
+    margin: 2,
+  },
+  uploadTitle: {
+    fontSize: 14,
+    fontWeight: "600",
+    color: "#000000",
+    marginBottom: 8,
+  },
+  fixedButtonsContainer: {
+    paddingVertical: moderateScale(10),
+  },
+  uploadContent: {
+    flex: 1,
+    marginRight: 14,
+  },
+  uploadSubtitle: {
+    fontSize: 12,
+    color: "#767D93",
+    fontWeight: "600",
+  },
+  termsRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingBottom: 20,
+  },
+  termsText: {
+    fontSize: 12,
+    color: "#000000",
+    fontWeight: "500",
+  },
+  checkbox: {
+    width: 19,
+    height: 19,
+    borderWidth: 2,
+    borderColor: "#ccc",
+    borderRadius: 4,
+    justifyContent: "center",
+    alignItems: "center",
+    marginRight: 5,
+  },
+  checkedCheckbox: {
+    backgroundColor: "#C7222A",
+    borderColor: "#C7222A",
+    marginRight: 5,
+  },
+  uploadButton: {
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: "#C7222A",
+    borderRadius: 60,
+    width: 48,
+    height: 48,
+    margin: 4,
+  },
+  uploadButtonText: {
+    fontSize: 12,
+    fontWeight: "500",
+    color: "#797979",
+  },
+});
+
+export default styles;

@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "icon": "birthday_reminder",
+      "title": "Birthday Reminder",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 2,
+      "icon": "new_lead_assignment",
+      "title": "New Lead Assignment",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 3,
+      "icon": "proposal_payment_failed",
+      "title": "Proposal Payment Failed",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 4,
+      "icon": "htmlmeter_product_release",
+      "title": "HLTMeter product released.",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 5,
+      "icon": "milestone_reached",
+      "title": "Milestone Reached",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 6,
+      "icon": "birthday_reminder",
+      "title": "Birthday Reminder",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 7,
+      "icon": "new_lead_assignment",
+      "title": "New Lead Assignment",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 8,
+      "icon": "proposal_payment_failed",
+      "title": "Proposal Payment Failed",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 9,
+      "icon": "htmlmeter_product_release",
+      "title": "HLTMeter product released.",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 10,
+      "icon": "milestone_reached",
+      "title": "Milestone Reached",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 11,
+      "icon": "birthday_reminder",
+      "title": "Birthday Reminder",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 12,
+      "icon": "new_lead_assignment",
+      "title": "New Lead Assignment",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 13,
+      "icon": "proposal_payment_failed",
+      "title": "Proposal Payment Failed",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 14,
+      "icon": "htmlmeter_product_release",
+      "title": "HLTMeter product released.",
+      "date": "2023-03-15"
+    },
+    {
+      "id": 15,
+      "icon": "milestone_reached",
+      "title": "Milestone Reached",
+      "date": "2023-03-15"
+    }
+  ]
+}

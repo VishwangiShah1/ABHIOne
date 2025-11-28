@@ -1,0 +1,235 @@
+import { StyleSheet } from "react-native";
+import { spacingScale, spacingVerticalScale } from "../../../res/ScaledSheet";
+import {
+    scale,
+    verticalScale,
+    moderateScale,
+} from "../../../res/scaling-utils";
+
+export const styles = StyleSheet.create({
+    safeAreaView: {
+        flex: 1,
+        paddingTop: spacingVerticalScale.space_14,
+        marginHorizontal: spacingScale.m3,
+    },
+    scrollViewContent: {
+        // flexGrow: 1,
+        // paddingHorizontal: moderateScale(16),
+        // paddingVertical: moderateScale(10),
+    },
+    proposalMainView: {
+        marginVertical: 10,
+        padding: moderateScale(30),
+        backgroundColor: "white",
+        borderRadius: moderateScale(20),
+        // shadowColor: "#000",
+        // shadowOffset: { width: 2, height: 2 },
+        // shadowOpacity: 0.05,
+        // shadowRadius: 4,
+        // elevation: 15,
+    },
+    ProposalDetailsTxt: {
+        fontSize: moderateScale(22),
+        color: "#333",
+        textAlign: "left",
+        fontWeight: "bold",
+    },
+    proposalDetailsView: {
+        marginTop: 25,
+        marginBottom: 10,
+    },
+    row: {
+        flexDirection: "row",
+        justifyContent: "space-between",
+        marginBottom: 18,
+    },
+    box: {
+        flex: 1, 
+        justifyContent: "center",
+        alignItems: "flex-start",
+        marginRight: 10, 
+        marginBottom: 10,
+    },
+    boxHeading: {
+        fontSize: 14,
+        fontWeight: "400",
+        color: "#888",
+        marginBottom: 8,
+        flexWrap: "wrap",
+    },
+    boxSubHeading: {
+        fontSize: 16,
+        color: "#000000",
+        fontWeight: "600",
+        flexWrap: "wrap", 
+    },
+    container: {
+        flex: 1,
+        position: 'relative',
+    },
+    DownloadInsuranceView: {
+        backgroundColor: "#F2F6FE",
+        height: 42,
+        justifyContent: "center",
+        borderRadius: moderateScale(4),
+    },
+    DownloadInsuranceTxt: {
+        fontSize: moderateScale(14),
+        color: "#333",
+        fontWeight: "500",
+        marginHorizontal: 20,
+    },
+    DownloadView: {
+        // width:200,
+        // height: 32,
+        alignItems: "flex-end",
+        justifyContent: "center",
+        zIndex: 1,
+        marginRight: 6,
+        position: "relative",
+    },
+    downloadButton: {
+        position: "absolute",
+        top: -38,
+        right: 0,
+        flexDirection: "row",
+        alignItems: "center",
+        paddingVertical: 8,
+        backgroundColor: "#ffffff",
+        borderRadius: 4,
+        shadowColor: "#000",
+        shadowOpacity: 0.1,
+        shadowOffset: { width: 0, height: 2 },
+        justifyContent: "center",
+        paddingHorizontal: 16,
+        zIndex: 10,
+    },
+    buttonImage: {
+        width: 16,
+        height: 16,
+        marginLeft: 8,
+    },
+    buttonText: {
+        fontSize: moderateScale(12),
+        color: "#144DB8",
+        fontWeight: "600",
+    },
+    gradientContainer: {
+        flex: 1,
+        marginVertical: 20,
+        borderRadius: moderateScale(20),
+        backgroundColor: "white",
+        borderRadius: moderateScale(20),
+        // shadowColor: "#000",
+        // shadowOffset: { width: 0, height: 2 },
+        // shadowOpacity: 0.1,
+        // shadowRadius: 4,
+        // elevation: 15,
+    },
+    abhaIDMainView: {
+        paddingVertical: moderateScale(20),
+        // backgroundColor: "white",
+        // borderRadius: moderateScale(20),
+        // shadowColor: "#000",
+        // shadowOffset: { width: 2, height: 2 },
+        // shadowOpacity: 0.05,
+        // shadowRadius: 4,
+        // elevation: 15,
+    },
+    createAbhaIdSubView: {
+        marginHorizontal: 10
+    },
+    abhiText: {
+        color: "#C7222A",
+        textAlign: "center",
+        fontSize: moderateScale(16),
+        fontWeight: "400",
+    },
+    createAbhaIdTxt: {
+        color: "#000000",
+        textAlign: "center",
+        fontSize: moderateScale(22),
+        fontWeight: "500",
+        marginVertical: 10
+    },
+    subHeadingSimple: {
+        color: "#2E2E2E",
+        textAlign: "center",
+        fontSize: moderateScale(16),
+        fontWeight: "400",
+    },
+    subHeading2: {
+        color: "#2E2E2E",
+        textAlign: "center",
+        fontSize: moderateScale(12),
+        fontWeight: "600",
+        marginVertical: 10,
+        marginHorizontal: 12
+    },
+    createAbhaIDBtnView: {
+        alignItems: "center",
+        justifyContent: "center",
+        flex: 1,
+    },
+    abhaBtnContainer: {
+        borderRadius: moderateScale(4),
+        paddingVertical: verticalScale(10),
+        paddingHorizontal: scale(12),
+        backgroundColor: "#C7222B",
+        alignSelf: "center",
+    },
+    abhaIdButtonTxt: {
+        fontSize: moderateScale(16),
+        fontWeight: "400",
+        textAlign: "center",
+        color: '#FFFFFF',
+    },
+    abhaIdImageView: {
+        width: "100%",
+        resizeMode: "cover",
+    },
+    DownloadAppMainView: {
+        height: 400,
+        marginVertical:20,
+        borderRadius: moderateScale(20),
+        // shadowColor: "#000",
+        // shadowOffset: { width: 2, height: 2 },
+        // shadowOpacity: 0.05,
+        // shadowRadius: 4,
+        // elevation: 15,
+    },
+    DownloadAppinsideView : {
+        backgroundColor: "grey",
+        width:500,
+        height:300,
+        alignSelf: "center",
+        paddingVertical:40,
+        marginHorizontal:30
+    }, 
+    Mobile_Banner_Image: {
+        width: "100%",
+        resizeMode: "contain",
+        marginVertical:10,
+    },
+    ButtonsOverlayContainer: {
+        position: 'absolute',
+        bottom: '10%', 
+        left: 50,
+        right: 50,
+        flexDirection: 'row',
+        justifyContent: 'center',
+        alignItems: 'center',
+        backgroundColor:"#F5EDEC"
+    },
+    StoreButton: {
+        marginHorizontal: 5, 
+        padding: 10,
+        borderRadius: 10,
+    },
+    StoreIcon: {
+        width: 70, 
+        height: 70,
+        resizeMode: 'contain',
+    },
+
+});

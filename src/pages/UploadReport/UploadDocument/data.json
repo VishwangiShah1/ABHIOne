@@ -1,0 +1,96 @@
+{
+  "detailsData": [
+    {
+      "Agent Code": "ABH1101006",
+      "Proposal ID": "220007619198",
+      "Proposal Sub-Status": "IF",
+      "Client ID": "1678566",
+      "Insured Name": "Jyoti R Thakkar",
+      "Business Type": "Roll Over",
+      "Policy Start Type": "05/04/2023",
+      "Policy End Type": "11-Feb-24",
+      "Policy Number": "23-23-0000136-00",
+      "Product Name": "Activ Assure",
+      "Policy Variant": "Individual",
+      "Plan Type": "Diamond",
+      "Plan Variant": "Activ Assure V2",
+      "Portability Yes/No": "Yes",
+      "Net Premium": 7661,
+      "Sum Insured": 300000,
+      "Inwarded Date OG": "6-Mar-23",
+      "Issue Date OG": "5-Apr-23",
+      "PR Date": "5-Apr-23",
+      "Port %": 100,
+      "Super %": 100,
+      "CI/CS/PA/ASP Credit %": 100,
+      "SI Credit %": 0,
+      "Weighted Net Premium of Annual Club FY24": 0
+    },
+    {
+      "Agent Code": "ABH11176579",
+      "Proposal ID": "230000279733",
+      "Proposal Sub-Status": "IF",
+      "Client ID": "PT91883610",
+      "Insured Name": "Yarramsetty SivaSai Kumar",
+      "Business Type": "New Business",
+      "Policy Start Type": "18/04/2023",
+      "Policy End Type": "17-Apr-26",
+      "Policy Number": "21-23-3853928-00",
+      "Product Name": "Activ Health V2",
+      "Policy Variant": "Floater",
+      "Plan Type": "Platinum - Enhanced",
+      "Plan Variant": "Activ Health V2",
+      "Portability Yes/No": "No",
+      "Net Premium": 26172,
+      "Sum Insured": 500000,
+      "Inwarded Date OG": "18-Apr-23",
+      "Issue Date OG": "18-Apr-23",
+      "PR Date": "18-Apr-23",
+      "Port %": 100,
+      "Super %": 100,
+      "CI/CS/PA/ASP Credit %": 100,
+      "SI Credit %": 100,
+      "Weighted Net Premium of Annual Club FY24": 26172
+    }
+  ],
+
+  "performanceData": [
+    {
+      "Code": "ABH1102376",
+      "Name": "Anjana Shah",
+      "MonthlyclubGWP_Weighted_as_on": "1,42,541",
+      "Monthly_ClubGWPDate": "26-Oct-23",
+      "Monthly_ClubStatus": "Not Qualified",
+      "Next_Club": "ZM Club",
+      "Monthly_Shortallfor_Nextlevel": "6,56,000",
+      "Quaterly_Status ": "Qualified",
+      "Monthly_Next_Level": "Free Text",
+      "RFB_business": "Free Text",
+      "RFB_Payout": "Free Text",
+      "RFB_Next_level": "Free Text",
+      "Loss Ratio": "90",
+      "Next_level_earning": "Free Text",
+      "QuaterlyclubGWP_Weighted_as_on": "1,23,233",
+      "Quaterly_ClubGWPDate": "1-Oct-23",
+      "Quaterly_Next_Level": "Free Text",
+      "Quaterly_Shortallfor_Nextlevel": "76,43,434"
+    }
+  ],
+  "annualClubData": [
+    {
+      "Code": "ABH1102376",
+      "Name": "Anjana Shah",
+      "Annual Club Status": "Not Qualified",
+      "Annual Club Status Year": "FY20",
+      "Annual Club GWP (Weighted) as on": "12,34,455",
+      "Annual Club GWP Year": "FY 20",
+      "Annual Club GWP Date": "9-Dec-20",
+      "NOP_Persistency": "55",
+      "FYAnnual Club Status": "Not Qualified",
+      "FY Annual Club Status Year": "FY 21",
+      "Next Club": "ZM Club",
+      "Shortall for Next level": "8,52,000",
+      "Loss Ratio": "100"
+    }
+  ]
+}

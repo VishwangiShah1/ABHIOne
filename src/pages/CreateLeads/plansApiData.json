@@ -1,0 +1,275 @@
+{
+  "data": {
+    "partnerId": 1,
+    "partnerName": "HDFC Bank",
+    "partnerCode": null,
+    "products": [
+      {
+        "productId": 1,
+        "productName": "Activ One Max",
+        "productCode": "7200",
+        "planCode": "MassMarket",
+        "subPlanCode": "MassMarket",
+        "productDescription": "The Active One Max plan offers exceptional health coverage with a range of robust features designed to provide maximum protection and financial flexibility. Earn up to 100% HealthReturns™ by maintaining a healthy lifestyle, rewarding you for prioritizing your well-being. The plan includes Claim Protect, which waives non-medical expenses, ensuring that unexpected costs are covered. Benefit from Super Reload, which automatically restores your sum insured up to 100% after a claim, ensuring continuous coverage",
+        "keyFeatures": "[\"No restrictions on the type of hospital room you choose\",\"Covers non-medical expenses or the cost of consumables such as gloves, oxygen masks, nebulization kits, etc.\",\"100% discount on renewal premiums\"]",
+        "imageUrl": "../../../../assets/logo/activeOne.svg",
+        "tenure1Premium": "15986.51",
+        "tenure2Premium": "29575.05",
+        "tenure3Premium": "47342.92",
+        "tenure1QuoteNumber": "QE0041215262411",
+        "tenure2QuoteNumber": "QE0041215292411",
+        "tenure3QuoteNumber": "QE0041215322411",
+        "t2DiscountAmount": "2032.18",
+        "t3DiscountAmount": "4457.90",
+        "t2DiscountPercentage": 7.5,
+        "t3DiscountPercentage": 10.0,
+        "productFeatures": [
+          {
+            "featureName": "Vaccine Cover",
+            "categoryName": "Health Add On",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Tele-OPD Consultation",
+            "categoryName": "Health Add On",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Personal Accident",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Durable Equipment Cover",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Second Medical Opinion for listed Major Illness",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Critical Illness",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Annual Screening Package for Cancer Diagnosed Patients",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Per Claim Deductable",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Preferred Provider Network",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Compassionate Visit",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Room Rent Type Options",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Cancer Booster",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "HLTH Meter",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          }
+        ]
+      },
+      {
+        "productId": 2,
+        "productName": "Activ One Max Plus",
+        "productCode": "7200",
+        "planCode": "MassMarket_Plus",
+        "subPlanCode": "MassMarket_Plus",
+        "productDescription": "The Active One Max + plan offers exceptional health coverage with a range of robust features designed to provide maximum protection and financial flexibility. Earn up to 100% HealthReturns™ by maintaining a healthy lifestyle, rewarding you for prioritizing your well-being. The plan includes Claim Protect, which waives non-medical expenses, ensuring that unexpected costs are covered. Benefit from Super Reload, which automatically restores your sum insured up to 100% after a claim, ensuring continuous coverage",
+        "keyFeatures": "[\"Unlimited Restoration Benifit\",\"Day Care treatments are covered\",\"Full Coverage even if you are hospitalize at home\"]",
+        "imageUrl": "../../../../assets/logo/activeOne.svg",
+        "tenure1Premium": "19316.60",
+        "tenure2Premium": "35735.71",
+        "tenure3Premium": "56597.17",
+        "tenure1QuoteNumber": "QE0041215282411",
+        "tenure2QuoteNumber": "QE0041215332411",
+        "tenure3QuoteNumber": "QE0041215342411",
+        "t2DiscountAmount": "2455.50",
+        "t3DiscountAmount": "5329.30",
+        "t2DiscountPercentage": 7.5,
+        "t3DiscountPercentage": 10.0,
+        "productFeatures": [
+          {
+            "featureName": "Tele-OPD Consultation",
+            "categoryName": "Health Add On",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Vaccine Cover",
+            "categoryName": "Health Add On",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Preferred Provider Network",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Compassionate Visit",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Room Rent Type Options",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Cancer Booster",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "HLTH Meter",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Second Medical Opinion for listed Major Illness",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Annual Screening Package for Cancer Diagnosed Patients",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Personal Accident",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Critical Illness",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Reduction In Specific Disease Waiting Period",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Reduction In Pre-Existing Disease Waiting Period",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Per Claim Deductable",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          }
+        ]
+      },
+      {
+        "productId": 3,
+        "productName": "Activ One VIP",
+        "productCode": "7200",
+        "planCode": "VIP",
+        "subPlanCode": "VIP",
+        "productDescription": "The Active One VIP Plan is a premium health insurance plan designed to offer comprehensive coverage with a range of exclusive benefits for those seeking top-tier healthcare protection. This plan provides extensive coverage with high sum insured options and additional features tailored to meet the needs of discerning policyholders.",
+        "keyFeatures": "[\"Option to cover costs of durable equipments like wheelchair, ventilator, etc.\",\"Covers expenses incurred for undergoing HIV / AIDS treatment\",\"Covers expenses associated with pregnancy\"]",
+        "imageUrl": "../../../../assets/logo/activeOne.svg",
+        "tenure1Premium": "41953.72",
+        "tenure2Premium": "77614.38",
+        "tenure3Premium": "128835.47",
+        "tenure1QuoteNumber": "QE0041215272411",
+        "tenure2QuoteNumber": "QE0041215312411",
+        "tenure3QuoteNumber": "QE0041215302411",
+        "t2DiscountAmount": "5333.10",
+        "t3DiscountAmount": "12131.40",
+        "t2DiscountPercentage": 7.5,
+        "t3DiscountPercentage": 10.0,
+        "productFeatures": [
+          {
+            "featureName": "Vaccine Cover",
+            "categoryName": "Health Add On",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Tele-OPD Consultation",
+            "categoryName": "Health Add On",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Personal Accident",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Critical Illness",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Durable Equipment Cover",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Second Medical Opinion for listed Major Illness",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Annual Screening Package for Cancer Diagnosed Patients",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Reduction In Specific Disease Waiting Period",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Reduction In Pre-Existing Disease Waiting Period",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Compassionate Visit",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Cancer Booster",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "Geographical extension to include USA and Canada\" for Global Cover (Emergency Only)",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          },
+          {
+            "featureName": "HLTH Meter",
+            "categoryName": "Optional Covers",
+            "featureDescription": null
+          }
+        ]
+      }
+    ]
+  }
+}

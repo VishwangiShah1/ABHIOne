@@ -1,0 +1,199 @@
+[
+  {
+    "id": "248",
+    "proposalNum": "UPP111206144556",
+    "agentCode": "4620973",
+    "productId": 1,
+    "productName": "Activ One Max",
+    "productCode": "7200",
+    "planCode": "MassMarket",
+    "subPlanCode": "MassMarket",
+    "productFeatures": [
+      "No restrictions on the type of hospital room you choose.",
+      "Covers non-medical expenses or the cost of consumables such as gloves, oxygen masks, nebulization kits, etc.",
+      "100% discount on renewal premiums."
+    ],
+    "proposerName": "Souvik",
+    "mobileNumber": "8486761515",
+    "selectedPremiumAmount": 51889.0,
+    "t1PremiumAmount": 27272.0,
+    "t2PremiumAmount": 51889.0,
+    "t3PremiumAmount": 76427.0,
+    "t2DiscountAmount": 6067.45,
+    "t3DiscountAmount": 10984.18,
+    "quoteNumber": "QE0042070072411",
+    "quoteData": {
+      "proposerPincode": "500013",
+      "proposerName": "Souvik",
+      "mobileNumber": "8486761515",
+      "typeOfBusiness": "NB",
+      "isEmployee": false,
+      "sumInsured": 5000000,
+      "numberOfInsuredMembers": 2,
+      "familySize": "2A",
+      "memberPolicyType": "Multi Individual",
+      "memberDobProposer": "1999-07-22",
+      "memberAgeProposer": 25,
+      "insuredMembers": {
+        "Self": true,
+        "Spouse": true
+      },
+      "insuredMemberDetails": [
+        {
+          "relation": "Self",
+          "roomCategory": "",
+          "memberAge": 25,
+          "sumInsured": 5000000,
+          "isChronic": "No",
+          "chronicDiseases": null,
+          "zone": null,
+          "memberGender": "M",
+          "memberdob": "1999-07-22",
+          "memberRelationCode": 24,
+          "pincode": "500013",
+          "city": null,
+          "zoneValue": null,
+          "state": null
+        },
+        {
+          "relation": "Spouse",
+          "roomCategory": "",
+          "memberAge": 22,
+          "sumInsured": 5000000,
+          "isChronic": "No",
+          "chronicDiseases": null,
+          "zone": null,
+          "memberGender": "F",
+          "memberdob": "2001-12-12",
+          "memberRelationCode": 24,
+          "pincode": "500013",
+          "city": null,
+          "zoneValue": null,
+          "state": null
+        }
+      ]
+    },
+    "selectedAddons": [],
+    "isFullQuoteComplete": false
+  },
+  {
+    "id": "245",
+    "proposalNum": "UPP111105361125",
+    "agentCode": "4620973",
+    "productId": 1,
+    "productName": "Activ One Max",
+    "productCode": "7200",
+    "planCode": "MassMarket",
+    "subPlanCode": "MassMarket",
+    "productFeatures": [
+      "No restrictions on the type of hospital room you choose.",
+      "Covers non-medical expenses or the cost of consumables such as gloves, oxygen masks, nebulization kits, etc.",
+      "100% discount on renewal premiums."
+    ],
+    "proposerName": "Pratik",
+    "mobileNumber": "9876543212",
+    "selectedPremiumAmount": 28065.0,
+    "t1PremiumAmount": 14354.0,
+    "t2PremiumAmount": 28065.0,
+    "t3PremiumAmount": 41694.0,
+    "t2DiscountAmount": 1928.41,
+    "t3DiscountAmount": 3926.01,
+    "quoteNumber": "QE0041855822411",
+    "quoteData": {
+      "proposerPincode": "500013",
+      "proposerName": "Pratik",
+      "mobileNumber": "9876543212",
+      "typeOfBusiness": "NB",
+      "isEmployee": false,
+      "sumInsured": 5000000,
+      "numberOfInsuredMembers": 1,
+      "familySize": "1A",
+      "memberPolicyType": "Multi Individual",
+      "memberDobProposer": "1999-10-07",
+      "memberAgeProposer": 25,
+      "insuredMembers": {
+        "Self": true
+      },
+      "insuredMemberDetails": [
+        {
+          "relation": "Self",
+          "roomCategory": "",
+          "memberAge": 25,
+          "sumInsured": 5000000,
+          "isChronic": "No",
+          "chronicDiseases": null,
+          "zone": null,
+          "memberGender": "M",
+          "memberdob": "1999-10-07",
+          "memberRelationCode": 24,
+          "pincode": "500013",
+          "city": null,
+          "zoneValue": null,
+          "state": null
+        }
+      ]
+    },
+    "selectedAddons": [],
+    "isFullQuoteComplete": false
+  },
+  {
+    "id": "240",
+    "proposalNum": "UPP110812136767",
+    "agentCode": "4620973",
+    "productId": 1,
+    "productName": "Activ One Max",
+    "productCode": "7200",
+    "planCode": "MassMarket",
+    "subPlanCode": "MassMarket",
+    "productFeatures": [
+      "No restrictions on the type of hospital room you choose.",
+      "Covers non-medical expenses or the cost of consumables such as gloves, oxygen masks, nebulization kits, etc.",
+      "100% discount on renewal premiums."
+    ],
+    "proposerName": "PRATIK",
+    "mobileNumber": "7738030781",
+    "selectedPremiumAmount": 30841.0,
+    "t1PremiumAmount": 15774.0,
+    "t2PremiumAmount": 30841.0,
+    "t3PremiumAmount": 45818.0,
+    "t2DiscountAmount": 2119.14,
+    "t3DiscountAmount": 4314.29,
+    "quoteNumber": "QE0041493812411",
+    "quoteData": {
+      "proposerPincode": "421201",
+      "proposerName": "PRATIK",
+      "mobileNumber": "7738030781",
+      "typeOfBusiness": "NB",
+      "isEmployee": false,
+      "sumInsured": 5000000,
+      "numberOfInsuredMembers": 1,
+      "familySize": "1A",
+      "memberPolicyType": "Multi Individual",
+      "memberDobProposer": "1999-10-07",
+      "memberAgeProposer": 25,
+      "insuredMembers": {
+        "Self": true
+      },
+      "insuredMemberDetails": [
+        {
+          "relation": "Self",
+          "roomCategory": "",
+          "memberAge": 25,
+          "sumInsured": 5000000,
+          "isChronic": "No",
+          "chronicDiseases": null,
+          "zone": null,
+          "memberGender": "M",
+          "memberdob": "1999-10-07",
+          "memberRelationCode": 24,
+          "pincode": "421201",
+          "city": null,
+          "zoneValue": null,
+          "state": null
+        }
+      ]
+    },
+    "selectedAddons": [],
+    "isFullQuoteComplete": false
+  }
+]

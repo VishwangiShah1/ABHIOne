@@ -1,0 +1,62 @@
+{
+  "cli": {
+    "version": ">= 10.0.3"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "channel": "development"
+    },
+    "production": {
+      "distribution": "store",
+      "channel": "production"
+    },
+    "testflight": {
+      "channel": "testflight",
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "channel": "preview",
+      "env": {
+        "USE_FRAMEWORKS": "static"
+      }
+    },
+    "preview1": {
+      "distribution": "internal",
+      "channel": "preview1"
+    },
+    "preview2": {
+      "distribution": "internal",
+      "channel": "preview2"
+    },
+    "preview3": {
+      "distribution": "internal",
+      "channel": "preview3"
+    },
+    "preview4": {
+      "distribution": "internal",
+      "channel": "preview4"
+    },
+    "preview11": {
+      "distribution": "internal",
+      "channel": "preview11"
+    },
+    "preview7": {
+      "distribution": "internal",
+      "channel": "preview7"
+    }
+  },
+  "submit": {
+    "production": {
+      "android": {
+        "track": "production"
+      },
+      "ios": {
+        "appleId": "abhisalesapp@gmail.com",
+        "appleTeamId": "5DN4DUTMMX"
+      }
+    }
+  }
+}

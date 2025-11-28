@@ -1,0 +1,97 @@
+{
+  "expo": {
+    "name": "ABHI One",
+    "slug": "abhi-one-app",
+    "version": "1.0.15",
+    "orientation": "portrait",
+    "icon": "./src/assets/AppIcon/ABHI_ONE_Logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./src/assets/AppIcon/ABHI_ONE_Logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/72f8d929-b280-482f-888d-21ce52c2a9ab",
+      "checkAutomatically": "ON_LOAD"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.adityabirlacapital.abhione",
+      "buildNumber": "17",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "NSCameraUsageDescription": "ABHI One needs camera access to take profile photos.",
+        "NSPhotoLibraryUsageDescription": "ABHI One needs access to your photo library to allow you to select profile pictures.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "scheme": "abhi",
+      "icon": "./src/assets/AppIcon/iTunesArtwork@2x.png",
+      "associatedDomains": ["applinks:upuat.adityabirlahealth.com"],
+      "appleTeamId": "5DN4DUTMMX"
+    },
+    "android": {
+      "allowBackup": false,
+      "softwareKeyboardLayoutMode": "pan",
+      "versionCode": 17,
+      "googleServicesFile": "./google-services.json",
+      "icon": "./src/assets/AppIcon/ic_launcher.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/AppIcon/ic_launcher_foreground.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": ["CAMERA", "VIBRATE"],
+      "package": "com.abhione.adityabirlacapital",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "abhi"
+            },
+            {
+              "scheme": "https",
+              "host": "upuat.adityabirlahealth.com"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./src/assets/AppIcon/ABHI_ONE_Logo.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "72f8d929-b280-482f-888d-21ce52c2a9ab"
+      }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-asset",
+      "expo-build-properties",
+      [
+        "@react-native-firebase/app",
+        {
+          "ios": {
+            "googleServicesFile": "./GoogleService-Info.plist"
+          },
+          "android": {
+            "googleServicesFile": "./google-services.json"
+          }
+        }
+      ],
+      [
+        "@react-native-firebase/crashlytics",
+        {
+          "crashlytics_auto_collection_enabled": true
+        }
+      ]
+    ],
+    "runtimeVersion": "1.0.15",
+    "owner": "abhi-dev",
+    "scheme": "abhi"
+  }
+}

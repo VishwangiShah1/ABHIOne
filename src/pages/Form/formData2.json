@@ -1,0 +1,626 @@
+{
+    "formTitle": "Health & Lifestyle",
+    "saveBtnTitle": "Save",
+    "prevBtnTitle": "Prev",
+    "resetBtnTitle": "",
+    "themeFile": "ABHI.css",
+    "formSections": [
+        {
+            "sectionTitle": "Health & Lifestyle",
+            "visibleLabel": true,
+            "visible": true,
+            "class": "col-md-12 section-title",
+            "formControls": [
+                {
+                    "name": "productQuestions1",
+                    "label": "Have you ever been diagnosed with /advised / taken treatment or observation is suggested or undergone any investigation or consulted a doctor or undergone or advised surgery or hospitalized for any one or more from the following?  If YES then please mention Details in the additional information section below",
+                    "idProperty": "1362472429092023",
+                    "visibleLabel": true,
+                    "visible": true,
+                    "type": "questionnaire",
+                    "method": "showOverlay",
+                    "class": "col-md-12",
+                    "subControls": [
+                        {
+                            "name": "demoMember",
+                            "label": "Demo Member",
+                            "class": "col-md-12",
+                            "type": "checkbox",
+                            "value": false,
+                            "visibleLabel": true,
+                            "visible": true
+                        },
+                        {
+                            "name": "demoType",
+                            "label": "demoType",
+                            "class": "col-md-12",
+                            "type": "",
+                            "isButton": true,
+                            "visible": false,
+                            "innerArrayControl": [
+                                [
+                                    {
+                                        "name": "diseaseName",
+                                        "label": "Disease Name",
+                                        "visibleLabel": true,
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "type": "select",
+                                        "options": [
+                                            {
+                                                "value": "1362473029092023",
+                                                "name": "Cancer, tumor, polyp or cyst"
+                                            },
+                                            {
+                                                "value": "1362474029092023",
+                                                "name": "Any heart disease or disorder, chest pain or discomfort, irregular heartbeats, palpitations or heart murmur"
+                                            },
+                                            {
+                                                "value": "1362474329092023",
+                                                "name": "Hypertension / High Blood Pressure(BP)/ High Cholesterol/Any other Lipid disorders"
+                                            },
+                                            {
+                                                "value": "1362474629092023",
+                                                "name": "Asthma / Tuberculosis (TB) / COPD/ Pleural effusion / Bronchitis / Emphysema or any other disease of Lungs, Pleura and airway or Respiratory disease?"
+                                            },
+                                            {
+                                                "value": "1362474929092023",
+                                                "name": "Thyroid disease/ Cushings disease/ Parathyroid Disease/ Addisons disease / Pituitary tumor/ disease or any other disorder of Endocrine system?"
+                                            },
+                                            {
+                                                "value": "1362475229092023",
+                                                "name": "Diabetes Mellitus / High Blood Sugar / Diabetes on Insulin or medication"
+                                            },
+                                            {
+                                                "value": "1362475529092023",
+                                                "name": "Motor Neuron Disease/ Muscular dystrophies/ Myasthenia Gravis/ Demyelinating disease or any other disease of Neuromuscular system (muscles and/or nervous system)"
+                                            },
+                                            {
+                                                "value": "1362475829092023",
+                                                "name": "Stroke/Paralysis/Transient Ischemic Attack/Multiple Sclerosis/Epilepsy/Mental-Psychiatric illness/ Parkinsonism/Alzheimers/Depression /Dementia or any other disease of Brain and Nervous System?"
+                                            },
+                                            {
+                                                "value": "1362476129092023",
+                                                "name": "Cirrhosis / Hepatitis / Wilsons disease / Pancreatitis / Liver disease / Crohns disease / Ulcerative Colitis /Inflammatory Bowel Diseases/ Piles or any other disease of Mouth, Esophagus, Liver, Gall bladder, Stomach or Intestines or any other part of Digestive System?"
+                                            },
+                                            {
+                                                "value": "1362476429092023",
+                                                "name": "Kidney Stones/ Renal Failure/ Dialysis/ Chronic Kidney Disease/ Prostate Disease or any other disease of Kidney, Urinary Tract or reproductive organs?"
+                                            },
+                                            {
+                                                "value": "1362470729092023",
+                                                "name": "HIV/SLE/ Rheumatoid Arthiritis / Scleroderma / Sarcoidosis/ Psoriasis/ bleeding or clotting disorders or any other diseases of Blood, Bone marrow/ Immunity or Skin."
+                                            },
+                                            {
+                                                "value": "1362471229092023",
+                                                "name": "Disease or disorder of eye, ear, nose or throat (except any sight related problems corrected by prescription lenses)?"
+                                            },
+                                            {
+                                                "value": "1362471529092023",
+                                                "name": "Disease of the musculoskeletal system / Or thopedic disorders/Degeneration, Fracture or dislocation of bones or joints/ avascular necrosis of joints or any other disorder related to it?"
+                                            },
+                                            {
+                                                "value": "1362471829092023",
+                                                "name": "Any other disease / health adversity / injury/ condition / treatment not mentioned above"
+                                            }
+                                        ],
+                                        "validators": [
+                                            {
+                                                "message": "This field is required.",
+                                                "required": true,
+                                                "validatorName": "required"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "treatmentDetails",
+                                        "label": "Treatment Details",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "validators": [
+                                            {
+                                                "message": "This field is required.",
+                                                "required": true,
+                                                "validatorName": "required"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "dateOfDiagnosis",
+                                        "label": "Date of Diagnosis",
+                                        "visibleLabel": true,
+                                        "type": "date",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "validators": [
+                                            {
+                                                "message": "This field is required.",
+                                                "required": true,
+                                                "validatorName": "required"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "lastConsultationDate",
+                                        "label": "Last Consultation Date",
+                                        "visibleLabel": true,
+                                        "type": "date",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "validators": [
+                                            {
+                                                "message": "This field is required.",
+                                                "required": true,
+                                                "validatorName": "required"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "disability",
+                                        "label": "Disability %",
+                                        "visibleLabel": true,
+                                        "type": "number",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "validators": [
+                                            {
+                                                "message": "This field is required.",
+                                                "required": true,
+                                                "validatorName": "required"
+                                            },
+                                            {
+                                                "message": "Number should contain only digits.",
+                                                "pattern": "^[0-9]{2}$",
+                                                "validatorName": "pattern"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "nameOfSurgery",
+                                        "label": "Name of Surgery (if any)",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "validators": [
+                                            {
+                                                "message": "This field is required.",
+                                                "required": true,
+                                                "validatorName": "required"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "periodOfHospitalization",
+                                        "label": "Period of hospitalization",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "validators": [
+                                            {
+                                                "message": "This field is required.",
+                                                "required": true,
+                                                "validatorName": "required"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "anyOtherInformation",
+                                        "label": "Any Other information",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "validators": [
+                                            {
+                                                "message": "This field is required.",
+                                                "required": true,
+                                                "validatorName": "required"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "name": "doneButton",
+                            "type": "button",
+                            "displayOnly": true,
+                            "disabled": true,
+                            "method": "closeOverlay",
+                            "class": "col-12 col-xl-12 text-right"
+                        }
+                    ]
+                },
+                {
+                    "name": "productQuestions2",
+                    "label": "Do you consume any of the following substances?(if yes, please mention the quantity)",
+                    "idProperty": "1362473329092023",
+                    "visibleLabel": true,
+                    "visible": true,
+                    "type": "questionnaire",
+                    "method": "showOverlay",
+                    "class": "col-md-12",
+                    "subControls": [
+                        {
+                            "name": "demoMember",
+                            "label": "Demo Member",
+                            "class": "col-md-12",
+                            "type": "checkbox",
+                            "value": false,
+                            "visibleLabel": true,
+                            "visible": true
+                        },
+                        {
+                            "name": "demoType",
+                            "label": "demoType",
+                            "class": "col-md-12",
+                            "type": "",
+                            "isButton": true,
+                            "visible": false,
+                            "innerArrayControl": [
+                                [
+                                    {
+                                        "name": "alcohol",
+                                        "label": "Alcohol [30ml ( number of pegs) of hard liquor/ pints of beer/ glass of wines]/Week",
+                                        "visibleLabel": true,
+                                        "type": "number",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "smoking",
+                                        "label": "Smoking (Number of Cigarette/bidi sticks)  per Week",
+                                        "visibleLabel": true,
+                                        "type": "number",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "panMasala",
+                                        "label": "Pan Masala/Gutkha (Number of small Pouches)  per Week",
+                                        "visibleLabel": true,
+                                        "type": "number",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "anyOtherSubstance",
+                                        "label": "Any Other substance (Name & Quantity)  per Week",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "consumptionPerWeek",
+                                        "label": "Consumption per Week",
+                                        "visibleLabel": true,
+                                        "type": "number",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "harmfulSubstances",
+                                        "label": "harmfulSubstances",
+                                        "visibleLabel": false,
+                                        "type": "boolen",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": false
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "name": "doneButton",
+                            "type": "button",
+                            "displayOnly": true,
+                            "disabled": true,
+                            "method": "closeOverlay",
+                            "class": "col-12 col-xl-12 text-right"
+                        }
+                    ]
+                },
+                {
+                    "name": "productQuestions3",
+                    "label": "Has any of the Proposed to be Insured been hospitalized/ recommended to take investigations/medication or has been under any prolonged treatment/ undergone surgery for any illness/injury other than for childbirth/minor injuries?",
+                    "idProperty": "1362472129092023",
+                    "visibleLabel": true,
+                    "visible": true,
+                    "type": "questionnaire",
+                    "method": "showOverlay",
+                    "class": "col-md-12",
+                    "subControls": [
+                        {
+                            "name": "demoMember",
+                            "label": "Demo Member",
+                            "class": "col-md-12",
+                            "type": "checkbox",
+                            "value": false,
+                            "visibleLabel": true,
+                            "visible": true
+                        },
+                        {
+                            "name": "demoType",
+                            "label": "demoType",
+                            "class": "col-md-12",
+                            "type": "",
+                            "isButton": true,
+                            "visible": false,
+                            "innerArrayControl": [
+                                [
+                                    {
+                                        "name": "diseaseName",
+                                        "label": "Disease Name",
+                                        "visibleLabel": true,
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "type": "text"
+                                    },
+                                    {
+                                        "name": "treatmentDetails",
+                                        "label": "Treatment Details",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "dateOfDiagnosis",
+                                        "label": "Date of Diagnosis",
+                                        "visibleLabel": true,
+                                        "type": "date",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "lastConsultationDate",
+                                        "label": "Last Consultation Date",
+                                        "visibleLabel": true,
+                                        "type": "date",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "disability",
+                                        "label": "Disability %",
+                                        "visibleLabel": true,
+                                        "type": "number",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "nameOfSurgery",
+                                        "label": "Name of Surgery (if any)",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "periodOfHospitalization",
+                                        "label": "Period of hospitalization",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "anyOtherInformation",
+                                        "label": "Any Other information",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "name": "doneButton",
+                            "type": "button",
+                            "displayOnly": true,
+                            "disabled": true,
+                            "method": "closeOverlay",
+                            "class": "col-12 col-xl-12 text-right"
+                        }
+                    ]
+                },
+                {
+                    "name": "productQuestions4",
+                    "label": "Has any of the Proposed to be Insured have been suffering/suffered from Covid-19 disease?",
+                    "idProperty": "1362472729092023",
+                    "visibleLabel": true,
+                    "visible": true,
+                    "type": "questionnaire",
+                    "method": "showOverlay",
+                    "class": "col-md-12",
+                    "subControls": [
+                        {
+                            "name": "demoMember",
+                            "label": "Demo Member",
+                            "class": "col-md-12",
+                            "type": "checkbox",
+                            "value": false,
+                            "visibleLabel": true,
+                            "visible": true
+                        },
+                        {
+                            "name": "demoType",
+                            "label": "demoType",
+                            "class": "col-md-12",
+                            "type": "",
+                            "isButton": true,
+                            "visible": false,
+                            "innerArrayControl": [
+                                [
+                                    {
+                                        "name": "diseaseName",
+                                        "label": "Disease Name",
+                                        "visibleLabel": true,
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true,
+                                        "type": "text"
+                                    },
+                                    {
+                                        "name": "treatmentDetails",
+                                        "label": "Treatment Details",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "dateOfDiagnosis",
+                                        "label": "Date of Diagnosis",
+                                        "visibleLabel": true,
+                                        "type": "date",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "lastConsultationDate",
+                                        "label": "Last Consultation Date",
+                                        "visibleLabel": true,
+                                        "type": "date",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "disability",
+                                        "label": "Disability %",
+                                        "visibleLabel": true,
+                                        "type": "number",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "nameOfSurgery",
+                                        "label": "Name of Surgery (if any)",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "periodOfHospitalization",
+                                        "label": "Period of hospitalization",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    },
+                                    {
+                                        "name": "anyOtherInformation",
+                                        "label": "Any Other information",
+                                        "visibleLabel": true,
+                                        "type": "text",
+                                        "value": "",
+                                        "class": "col-md-6",
+                                        "visible": true
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "name": "doneButton",
+                            "type": "button",
+                            "displayOnly": true,
+                            "disabled": true,
+                            "method": "closeOverlay",
+                            "class": "col-12 col-xl-12 text-right"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "sectionTitle": "Bottom Section",
+            "visible": true,
+            "class": "section-title bottom-section",
+            "formControls": [
+                {
+                    "name": "plandetails",
+                    "label": "Plan Details",
+                    "visibleLabel": true,
+                    "type": "summary",
+                    "value": "",
+                    "class": "col-md-12",
+                    "visible": true,
+                    "disabled": true
+                },
+                {
+                    "name": "productName",
+                    "label": "Product Name",
+                    "visibleLabel": false,
+                    "visible": true,
+                    "disabled": true,
+                    "type": "boldtext",
+                    "class": "col-12 col-md-6 col-lg-3 bottom-product",
+                    "value": "",
+                    "text": "Aditya Birla Health Insurance"
+                },
+                {
+                    "name": "totalPremium",
+                    "label": "Total Premium/Incl tax",
+                    "visibleLabel": true,
+                    "visible": true,
+                    "type": "boldtext",
+                    "class": "col-12 col-md-6 col-lg-3 bottom-total-premium",
+                    "value": "",
+                    "disabled": true
+                },
+                {
+                    "name": "next",
+                    "label": "Next",
+                    "visibleLabel": false,
+                    "visible": true,
+                    "type": "button",
+                    "class": "col-12 col-md-6 col-lg-2 next-btn",
+                    "methodName": "onSubmit"
+                },
+                {
+                    "name": "back",
+                    "label": "Back",
+                    "visibleLabel": false,
+                    "visible": true,
+                    "type": "button",
+                    "class": "col-12 col-md-6 col-lg-2 back-btn",
+                    "methodName": "onPrevious"
+                }
+            ]
+        }
+    ]
+}
